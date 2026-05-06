@@ -1,0 +1,467 @@
+/* =========================================
+   1. Сброс и Базовые стили
+   ========================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4fbfd; /* Очень светлый голубой фон */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s ease;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* =========================================
+   2. Шапка (Header) и Навигация
+   ========================================= */
+header {
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+/* Пункт 1: Навигация */
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px 0;
+    background-color: #00bcd4; /* Цвет свежей воды */
+}
+
+nav ul li a {
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+nav ul li a:hover {
+    color: #e0f7fa;
+    text-decoration: underline;
+}
+
+/* Пункт 4: Баннер */
+.banner {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #00bcd4 0%, #0097a7 100%);
+    color: #fff;
+}
+
+.banner h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.banner h2 {
+    font-size: 1.5rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+/* =========================================
+   3. Основной контент (Общие отступы)
+   ========================================= */
+main {
+    flex: 1; /* Чтобы футер прижимался к низу */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    width: 100%;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+h2 {
+    color: #00838f;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    text-transform: uppercase;
+}
+
+/* =========================================
+   4. Страница index.html
+   ========================================= */
+
+/* Пункт 5: Преимущества */
+.advantages {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.advantage-item {
+    flex: 1;
+    min-width: 250px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,188,212, 0.1);
+    border: 1px solid #b2ebf2;
+}
+
+.advantage-item p {
+    font-size: 1.1rem;
+    color: #006064;
+    font-weight: 500;
+}
+
+/* Пункт 6: Выбор услуг */
+.choice {
+    text-align: center;
+    padding: 40px;
+    background-color: #ffeb3b; /* Яркий акцент, как лимон */
+    border-radius: 20px;
+    color: #d50000;
+}
+
+/* Пункт 7: О компании */
+.about {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 1.2rem;
+    color: #555;
+}
+
+.about p {
+    margin-bottom: 15px;
+}
+
+/* Пункт 8: Отзывы */
+.reviews {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.review {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #00bcd4;
+}
+
+.review__text blockquote {
+    font-style: italic;
+    color: #444;
+    position: relative;
+}
+
+.review__text blockquote::before {
+    content: "“";
+    font-size: 3rem;
+    color: #b2ebf2;
+    position: absolute;
+    top: -20px;
+    left: -10px;
+}
+
+/* Пункт 9: Обратная связь */
+.contact {
+    text-align: center;
+    background-color: #e0f7fa;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.contact h2 {
+    margin-bottom: 10px;
+    color: #006064;
+}
+
+.contact p {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #d50000;
+    margin: 20px 0;
+}
+
+/* Пункт 10: Карта */
+.map {
+    text-align: center;
+}
+
+.map h2:last-of-type {
+    font-size: 1.2rem;
+    color: #777;
+    margin-top: -20px;
+    margin-bottom: 20px;
+}
+
+/* Заглушка для карты */
+.map iframe, .map .map-placeholder {
+    width: 100%;
+    height: 400px;
+    background-color: #ddd;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+}
+
+/* =========================================
+   5. Страница filling.html (Вкусы)
+   ========================================= */
+
+/* Пункт 11: Заголовки */
+.flavors-intro {
+    text-align: center;
+}
+
+/* Пункт 12: Сетка вкусов */
+.flavor-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.flavor-list figure {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.flavor-list figure:hover {
+    transform: translateY(-5px);
+}
+
+.flavor-list img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.flavor-list figcaption {
+    padding: 15px;
+    font-weight: bold;
+    color: #00838f;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+/* =========================================
+   6. Страница delivery.html
+   ========================================= */
+
+/* Пункт 13: Текст доставки */
+.delivery-text {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+/* Таблица доставки */
+.delivery-table table {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.delivery-table th, 
+.delivery-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.delivery-table th {
+    background-color: #00bcd4;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.delivery-table tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* =========================================
+   7. Страница cakes.html (Каталог напитков)
+   ========================================= */
+
+/* Пункты 14-15: Карточка товара */
+.cake {
+    display: flex;
+    flex-wrap: wrap;
+    background: #fff;
+    margin-bottom: 40px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    border: 1px solid #e0f7fa;
+}
+
+.cake__descript {
+    flex: 2;
+    padding: 40px;
+    min-width: 300px;
+}
+
+.cake__descript h2 {
+    text-align: left;
+    margin-bottom: 15px;
+    color: #d50000; /* Ягодный цвет для названия напитка */
+}
+
+.cake__descript p {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.cake__buy {
+    flex: 1;
+    background-color: #fafafa;
+    padding: 40px;
+    min-width: 250px;
+    border-left: 1px solid #eee;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.cake__buy__wrap__filling,
+.cake__buy__wrap__price {
+    margin-bottom: 20px;
+}
+
+.cake__buy h3 {
+    font-size: 1rem;
+    text-transform: uppercase;
+    color: #00838f;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #b2ebf2;
+    display: inline-block;
+}
+
+.cake__buy ul li {
+    margin-bottom: 5px;
+    color: #666;
+}
+
+.cake__buy ul li::before {
+    content: "•";
+    color: #00bcd4;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+/* Кнопка заказа (опционально, для красоты) */
+.cake__buy button {
+    background-color: #00bcd4;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.cake__buy button:hover {
+    background-color: #00838f;
+}
+
+/* =========================================
+   8. Подвал (Footer)
+   ========================================= */
+footer {
+    background-color: #263238; /* Темный цвет для контраста */
+    color: #cfd8dc;
+    padding: 40px 20px;
+    margin-top: auto;
+}
+
+.footer__menu nav ul {
+    background: transparent;
+    justify-content: center;
+    padding: 0;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #37474f;
+    padding-bottom: 20px;
+}
+
+.footer__info,
+.footer__social,
+.footer__add {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+}
+
+.footer__social p {
+    color: #00bcd4;
+    font-weight: bold;
+}
+
+.footer__add p {
+    opacity: 0.7;
+    font-size: 0.8rem;
+}
+
+/* =========================================
+   9. Адаптивность (Медиа-запросы)
+   ========================================= */
+@media (max-width: 768px) {
+    .banner h1 {
+        font-size: 2rem;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .advantages {
+        flex-direction: column;
+    }
+
+    .cake {
+        flex-direction: column;
+    }
+
+    .cake__buy {
+        border-left: none;
+        border-top: 1px solid #eee;
+    }
+}
